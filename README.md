@@ -1,39 +1,90 @@
-📝 Tasks – Modern To-Do List App
+# 📝 Tasks – Modern To-Do List App 🚀
 
 A beautiful, modern to-do list application designed to help users stay organized and productive with a clean UI and simple daily workflow.
 
-✨ Features
+---
 
-➕ Add Tasks
+## 📌 Overview
 
-Task title
+Tasks is a minimal and modern productivity app that helps users manage their daily tasks efficiently.
 
-Optional description
+Built with a clean design philosophy, it focuses on:
 
-Priority selection (Low / Medium / High)
+- Simplicity  
+- Smooth user experience  
+- Distraction-free task management  
+- Daily workflow reset  
 
-✅ Task Management
+---
 
-Mark tasks as completed
+## ✨ Features
 
-View pending tasks in a clean list
+## ➕ Add Tasks
+- Add task title  
+- Optional task description  
+- Priority selection:
+  - Low  
+  - Medium  
+  - High  
 
-See completed tasks separately
+---
 
-🔄 Refresh Day
+## ✅ Task Management
+- Mark tasks as completed  
+- View pending tasks in a clean list  
+- See completed tasks separately  
+- Organized task display for better clarity  
 
-Reset the app to a new day
+---
 
-Clears all pending and completed tasks
+## 🔄 Refresh Day
+- Reset the app to a new day  
+- Clears all pending tasks  
+- Clears completed tasks  
+- Start fresh with an empty to-do list  
 
-Starts fresh with an empty to-do list
+---
 
-🌙 Modern UI
+## 🌙 Modern UI
+- Minimal dark-themed design  
+- Smooth animations  
+- Elegant hover effects  
+- Clean typography  
+- Balanced spacing  
 
-Minimal, dark-themed design
+---
 
-Smooth animations and hover effects
+## 📱 Responsive Design
+- Fully responsive layout  
+- Works on mobile, tablet, and desktop  
+- Optimized user experience across devices  
 
-Clean typography and spacing
+---
 
-📱 Responsive Design
+## 🎯 Project Goal
+
+Build a modern and lightweight productivity app that can:
+
+✔ Help users manage daily tasks  
+✔ Provide a distraction-free interface  
+✔ Encourage daily reset habit  
+✔ Deliver smooth and modern UX  
+
+---
+
+## 🚀 Future Improvements
+
+- Local storage persistence  
+- Drag & drop task reordering  
+- Due date support  
+- Task categories  
+- Light/Dark mode toggle  
+- Cloud sync support  
+
+---
+
+## 👨‍💻 Author
+
+**Prince Kumar**   
+
+> Designing clean and modern user experiences that improve productivity.
